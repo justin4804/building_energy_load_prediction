@@ -1,0 +1,25 @@
+Model,Feature,Coefficient
+OLS Linear Regression,X1,-61.87335423897983
+OLS Linear Regression,X2,-0.060105271365024804
+OLS Linear Regression,X3,0.03755346532191756
+OLS Linear Regression,X4,-0.04882936835137144
+OLS Linear Regression,X5,4.123669206676684
+OLS Linear Regression,X6,-0.03243911252464677
+OLS Linear Regression,X7,20.143192483194806
+OLS Linear Regression,X8,0.21110283343317549
+Ridge Regression,X1,-51.030745263277616
+Ridge Regression,X2,-0.03233669201188362
+Ridge Regression,X3,0.022901164136030536
+Ridge Regression,X4,-0.07280568265732623
+Ridge Regression,X5,4.2756654662699045
+Ridge Regression,X6,-0.03220928569133871
+Ridge Regression,X7,20.13706341938811
+Ridge Regression,X8,0.2119683889490889
+Lasso Regression,X1,-43.291172153429606
+Lasso Regression,X2,-0.0
+Lasso Regression,X3,0.0
+Lasso Regression,X4,-0.11028689637034367
+Lasso Regression,X5,4.506391836300872
+Lasso Regression,X6,-0.02128132405262521
+Lasso Regression,X7,20.123903895268295
+Lasso Regression,X8,0.20729266902640617

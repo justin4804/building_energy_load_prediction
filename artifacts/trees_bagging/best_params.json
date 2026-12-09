@@ -1,0 +1,46 @@
+{
+  "DecisionTree|Heating_Load": {
+    "ccp_alpha": 0.001,
+    "max_depth": 7,
+    "max_leaf_nodes": 50,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2
+  },
+  "DecisionTree|Cooling_Load": {
+    "ccp_alpha": 0.01,
+    "max_depth": 7,
+    "max_leaf_nodes": 50,
+    "min_samples_leaf": 3,
+    "min_samples_split": 10
+  },
+  "Bagging|Heating_Load": {
+    "n_estimators": 100,
+    "max_samples": 0.85,
+    "max_features": 1.0,
+    "estimator__min_samples_leaf": 1,
+    "estimator__max_depth": 8,
+    "bootstrap_features": false,
+    "bootstrap": true
+  },
+  "Bagging|Cooling_Load": {
+    "n_estimators": 100,
+    "max_samples": 0.85,
+    "max_features": 0.8,
+    "estimator__min_samples_leaf": 1,
+    "estimator__max_depth": 12,
+    "bootstrap_features": false,
+    "bootstrap": true
+  },
+  "RandomForest|Heating_Load": {
+    "max_depth": 20,
+    "max_features": 1.0,
+    "min_samples_leaf": 1,
+    "n_estimators": 200
+  },
+  "RandomForest|Cooling_Load": {
+    "max_depth": null,
+    "max_features": 0.125,
+    "min_samples_leaf": 1,
+    "n_estimators": 300
+  }
+}

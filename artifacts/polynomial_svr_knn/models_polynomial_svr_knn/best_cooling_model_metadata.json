@@ -1,0 +1,37 @@
+{
+  "target": "cooling",
+  "target_column": "Y2",
+  "selected_model": "SVR-RBF",
+  "selection_rule": "lowest mean 5-fold CV RMSE on the training set",
+  "best_params": {
+    "regressor__svr__C": 300,
+    "regressor__svr__epsilon": 0.01,
+    "regressor__svr__gamma": 0.1
+  },
+  "cv_metrics": {
+    "MAE": 0.9589521085627322,
+    "RMSE": 1.5609668364204876,
+    "R2": 0.9721773513160402
+  },
+  "test_metrics_reporting_only": {
+    "MAE": 0.8413969241985512,
+    "RMSE": 1.4509233739745104,
+    "R2": 0.9772799329166795
+  },
+  "feature_columns": [
+    "X1",
+    "X2",
+    "X3",
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8"
+  ],
+  "random_state": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "sklearn_version": "1.8.0",
+  "python_version": "3.13.5",
+  "saved_at": "2026-12-09T06:27:22"
+}

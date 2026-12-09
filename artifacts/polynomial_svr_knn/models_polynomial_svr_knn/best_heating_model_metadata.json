@@ -1,0 +1,35 @@
+{
+  "target": "heating",
+  "target_column": "Y1",
+  "selected_model": "Poly3-Ridge",
+  "selection_rule": "lowest mean 5-fold CV RMSE on the training set",
+  "best_params": {
+    "reg__alpha": 0.001
+  },
+  "cv_metrics": {
+    "MAE": 0.3466061907991188,
+    "RMSE": 0.4791046545325487,
+    "R2": 0.9977017808184676
+  },
+  "test_metrics_reporting_only": {
+    "MAE": 0.4101064816060825,
+    "RMSE": 0.542081361620642,
+    "R2": 0.9971807981352332
+  },
+  "feature_columns": [
+    "X1",
+    "X2",
+    "X3",
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8"
+  ],
+  "random_state": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "sklearn_version": "1.8.0",
+  "python_version": "3.13.5",
+  "saved_at": "2026-12-09T06:26:41"
+}

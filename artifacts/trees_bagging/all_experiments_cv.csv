@@ -1,0 +1,35 @@
+Target,Model,Feature_Set,Stage,CV_MAE,CV_RMSE,CV_RMSE_std,CV_R2,Params,Note
+Heating_Load,DecisionTree(default),base_8,baseline,0.38335239237638297,0.5904528883734804,0.02702846433371047,0.9964926317644227,None,default hyper-params
+Heating_Load,"RandomForest(default,300)",base_8,baseline,0.344651799280288,0.5200864873060952,0.0251446573545578,0.9972843225573957,None,default hyper-params
+Heating_Load,DecisionTree(default),no_surface_area,baseline,0.3896721311475411,0.5989685677887806,0.046435406364022776,0.9963631685005978,None,default hyper-params
+Heating_Load,"RandomForest(default,300)",no_surface_area,baseline,0.3464384006397445,0.5229007963539544,0.024750726133422052,0.9972549430617779,None,default hyper-params
+Heating_Load,DecisionTree(default),no_orientation,baseline,0.35767008752054746,0.533575672424137,0.023733630742096206,0.9971426300006693,None,default hyper-params
+Heating_Load,"RandomForest(default,300)",no_orientation,baseline,0.3414210144879294,0.5006307511398889,0.03667122822700187,0.9974795382768079,None,default hyper-params
+Heating_Load,DecisionTree(default),compact_core,baseline,0.3576700875205474,0.533575672424137,0.02373363074209617,0.9971426300006693,None,default hyper-params
+Heating_Load,"RandomForest(default,300)",compact_core,baseline,0.3423904278537998,0.50136011722997,0.03669094777683939,0.9974728839691291,None,default hyper-params
+Heating_Load,DecisionTree(default),engineered_all,baseline,0.38636052245768376,0.5949261349486056,0.026285079744896446,0.9964428026645221,None,default hyper-params
+Heating_Load,"RandomForest(default,300)",engineered_all,baseline,0.3460261362121827,0.5227097724290792,0.025326243595779653,0.9972576030904451,None,default hyper-params
+Heating_Load,DecisionTree(default),engineered_no_ori,baseline,0.35767008752054735,0.533575672424137,0.0237336307420962,0.9971426300006693,None,default hyper-params
+Heating_Load,"RandomForest(default,300)",engineered_no_ori,baseline,0.3422059426180722,0.5010285683514868,0.038094561381850925,0.9974757404144647,None,default hyper-params
+Cooling_Load,DecisionTree(default),base_8,baseline,1.1759652139144343,2.1548201421902298,0.1676061041571649,0.9477842543700801,None,default hyper-params
+Cooling_Load,"RandomForest(default,300)",base_8,baseline,1.0293534364032186,1.7130829468380298,0.15578662508122332,0.9669659895597956,None,default hyper-params
+Cooling_Load,DecisionTree(default),no_surface_area,baseline,1.178048780487805,2.159594986187301,0.09810069283420514,0.9475329590920568,None,default hyper-params
+Cooling_Load,"RandomForest(default,300)",no_surface_area,baseline,1.0323279443778066,1.7153662487564714,0.15192249194091112,0.9668823231210183,None,default hyper-params
+Cooling_Load,DecisionTree(default),no_orientation,baseline,1.2730952507885733,2.2572721582659354,0.22764279279616462,0.9426051240580329,None,default hyper-params
+Cooling_Load,"RandomForest(default,300)",no_orientation,baseline,1.1886841328606743,2.047950012570199,0.15814903425237156,0.952850412294462,None,default hyper-params
+Cooling_Load,DecisionTree(default),compact_core,baseline,1.272921809054156,2.2572211762869077,0.22763530199463977,0.9426076969575957,None,default hyper-params
+Cooling_Load,"RandomForest(default,300)",compact_core,baseline,1.1881673264763495,2.0468441282867227,0.15803801163192388,0.9528998583628352,None,default hyper-params
+Cooling_Load,DecisionTree(default),engineered_all,baseline,1.2282132480341197,2.2549214358330776,0.3002764851944876,0.9424293435513883,None,default hyper-params
+Cooling_Load,"RandomForest(default,300)",engineered_all,baseline,1.0704941467857323,1.8138332894584877,0.16561182831905388,0.9629742844407245,None,default hyper-params
+Cooling_Load,DecisionTree(default),engineered_no_ori,baseline,1.268802567861744,2.2449642143262007,0.22715929049376046,0.9432179581648208,None,default hyper-params
+Cooling_Load,"RandomForest(default,300)",engineered_no_ori,baseline,1.188658209627921,2.048758538276373,0.14968411879828106,0.9528508477792357,None,default hyper-params
+Heating_Load,DecisionTree,no_orientation,tuned,0.34779832756673024,0.48539932940588904,0.05281762893734227,0.9976216336207683,"{'ccp_alpha': 0.001, 'max_depth': 7, 'max_leaf_nodes': 50, 'min_samples_leaf': 1, 'min_samples_split': 2}",exhaustive grid
+Cooling_Load,DecisionTree,base_8,tuned,1.1571209795934894,1.8240955229963074,0.12609257177729047,0.9625215943337917,"{'ccp_alpha': 0.01, 'max_depth': 7, 'max_leaf_nodes': 50, 'min_samples_leaf': 3, 'min_samples_split': 10}",exhaustive grid
+Heating_Load,Bagging(default),no_orientation,baseline,0.35832177926184006,0.5212215643058148,0.050086311355548065,0.9972551624719728,None,10 full-depth trees
+Cooling_Load,Bagging(default),base_8,baseline,1.0832884312941489,1.8392945115116865,0.15524749963149814,0.9618740268607657,None,10 full-depth trees
+Heating_Load,Bagging,no_orientation,tuned,0.341764913554667,0.49629843365462933,0.031391380916818236,0.9975289202443705,"{'n_estimators': 100, 'max_samples': 0.85, 'max_features': 1.0, 'estimator__min_samples_leaf': 1, 'estimator__max_depth': 8, 'bootstrap_features': False, 'bootstrap': True}",
+Cooling_Load,Bagging,base_8,tuned,1.1212108233628708,1.6620765324142315,0.15292418072882236,0.9689283217111434,"{'n_estimators': 100, 'max_samples': 0.85, 'max_features': 0.8, 'estimator__min_samples_leaf': 1, 'estimator__max_depth': 12, 'bootstrap_features': False, 'bootstrap': True}",
+Heating_Load,RandomForest(stage1),no_orientation,tuned,0.3435756000544471,0.5020132272611605,0.03776482104570736,0.9974687980738783,"{'n_estimators': 200, 'min_samples_split': 2, 'min_samples_leaf': 1, 'max_samples': 0.7, 'max_features': 1.0, 'max_depth': 24, 'bootstrap': True}",randomized
+Heating_Load,RandomForest,no_orientation,tuned,0.3435756000544471,0.5020132272611605,0.03776482104570736,0.9974687980738783,"{'max_depth': 20, 'max_features': 1.0, 'min_samples_leaf': 1, 'n_estimators': 200}",stage-2 grid refinement
+Cooling_Load,RandomForest(stage1),base_8,tuned,1.1131552456591902,1.667312273965446,0.18638664229014065,0.9686779438719787,"{'n_estimators': 300, 'min_samples_split': 2, 'min_samples_leaf': 1, 'max_samples': 0.7, 'max_features': 0.33, 'max_depth': 8, 'bootstrap': True}",randomized
+Cooling_Load,RandomForest,base_8,tuned,1.0873797088148889,1.5911874380379978,0.15401667840636946,0.9714963773886349,"{'max_depth': None, 'max_features': 0.125, 'min_samples_leaf': 1, 'n_estimators': 300}",stage-2 grid refinement
